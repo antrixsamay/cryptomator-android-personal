@@ -40,6 +40,7 @@
 	<string name="error_vault_version_mismatch">Version specified in %1$s is different to %2$s</string>
 	<string name="error_vault_key_invalid">%1$s does not match with this %2$s</string>
 	<string name="error_vault_config_loading">General error while loading the vault config</string>
+	<string name="error_file_not_found_after_opening_using_3party">Local file isn\'t present anymore after switching back to Cryptomator. Possible changes cannot be propagated back to the cloud.</string>
 	<string name="error_no_such_bucket">No such bucket</string>
 	<string name="error_masterkey_location_not_supported">Custom Masterkey location not supported yet</string>
 	<string name="error_interact_with_fdroid_but_fdroid_missing">Failed to communicate with the F-Droid app. Not installed?</string>
@@ -141,6 +142,21 @@
 	<string name="cloud_names_web_de" translatable="false">WEB.DE Online-Speicher</string>
 	<string name="cloud_names_woelkli" translatable="false">wölkli</string>
 	<string name="cloud_names_yandex_disk" translatable="false">Yandex Disk</string>
+	<string name="cloud_names_akamai" translatable="false">Akamai Object Storage</string>
+	<string name="cloud_names_amazon_s3" translatable="false">Amazon S3</string>
+	<string name="cloud_names_backblaze_b2" translatable="false">Backblaze B2</string>
+	<string name="cloud_names_cloudflare_r2" translatable="false">Cloudflare R2</string>
+	<string name="cloud_names_digitalocean_spaces" translatable="false">DigitalOcean Spaces</string>
+	<string name="cloud_names_exoscale" translatable="false">Exoscale Object Storage</string>
+	<string name="cloud_names_google_cloud_storage" translatable="false">Google Cloud Storage</string>
+	<string name="cloud_names_hetzner" translatable="false">Hetzner Object Storage</string>
+	<string name="cloud_names_ionos" translatable="false">IONOS Object Storage</string>
+	<string name="cloud_names_minio" translatable="false">MinIO</string>
+	<string name="cloud_names_ovhcloud" translatable="false">OVHcloud Object Storage</string>
+	<string name="cloud_names_scaleway" translatable="false">Scaleway Object Storage</string>
+	<string name="cloud_names_storj" translatable="false">Storj</string>
+	<string name="cloud_names_vultr" translatable="false">Vultr Object Storage</string>
+	<string name="cloud_names_wasabi" translatable="false">Wasabi</string>
 
 	<!-- # permission -->
 
@@ -305,6 +321,11 @@
 	<string name="screen_s3_settings_bucket_label">Existing Bucket</string>
 	<string name="screen_s3_settings_endpoint_label">Endpoint</string>
 	<string name="screen_s3_settings_region_label">Region</string>
+	<string name="screen_s3_settings_other_choice">Other…</string>
+	<string name="screen_s3_settings_example">e.g. %1$s</string>
+	<string name="screen_s3_settings_server_label">Server Address</string>
+	<string name="screen_s3_settings_account_id_label">Account ID</string>
+	<string name="screen_s3_settings_endpoint_name_label">Endpoint Name</string>
 	<string name="screen_s3_settings_amazon_s3_text" translatable="false">Amazon S3</string>
 
 	<string name="screen_s3_settings_msg_display_name_not_empty">Display Name can\'t be empty</string>
@@ -312,6 +333,20 @@
 	<string name="screen_s3_settings_msg_secret_key_not_empty">Secret Key can\'t be empty</string>
 	<string name="screen_s3_settings_msg_bucket_not_empty">Bucket can\'t be empty</string>
 	<string name="screen_s3_settings_msg_endpoint_and_region_not_empty">Endpoint or Region can\'t be empty</string>
+	<string name="screen_s3_settings_msg_server_not_empty">Server Address can\'t be empty</string>
+	<string name="screen_s3_settings_msg_server_is_invalid">Server Address is invalid</string>
+	<string name="screen_s3_settings_msg_region_not_empty">Region can\'t be empty</string>
+	<string name="screen_s3_settings_msg_region_is_invalid">Region is invalid</string>
+	<string name="screen_s3_settings_msg_account_id_not_empty">Account ID can\'t be empty</string>
+	<string name="screen_s3_settings_msg_account_id_is_invalid">Account ID is invalid</string>
+	<string name="screen_s3_settings_msg_endpoint_name_not_empty">Endpoint Name can\'t be empty</string>
+	<string name="screen_s3_settings_msg_endpoint_name_is_invalid">Endpoint Name is invalid</string>
+	<string name="screen_s3_settings_akamai_hint">You find the endpoint name in the details of your bucket, in front of .linodeobjects.com.</string>
+	<string name="screen_s3_settings_backblaze_b2_hint">Create an application key and use its keyID as access key and its applicationKey as secret key. The master application key doesn\'t work.</string>
+	<string name="screen_s3_settings_cloudflare_r2_hint">Create an R2 API token to get the access key and secret key. Buckets with a jurisdiction need an S3 connection instead.</string>
+	<string name="screen_s3_settings_google_cloud_storage_hint">Create an HMAC key under Cloud Storage &gt; Settings &gt; Interoperability and use its access ID as access key.</string>
+	<string name="screen_s3_settings_storj_hint">Create S3 credentials in the Storj console to get the access key and secret key.</string>
+	<string name="screen_s3_settings_vultr_hint">You find the endpoint name in the hostname of your Object Storage, in front of .vultrobjects.com.</string>
 
 	<!-- ## screen: enter vault name -->
 	<string name="screen_enter_vault_name_title" translatable="false">@string/screen_vault_list_action_create_new_vault</string>
@@ -387,6 +422,7 @@
 	<string name="screen_settings_section_support">Support</string>
 	<string name="screen_settings_contact_label">Request help</string>
 	<string name="screen_settings_support_uri" translatable="false">https://cryptomator.org/contact/</string>
+	<string name="screen_settings_rate_app_label">Rate app</string>
 	<string name="screen_settings_debug_mode_label">Debug mode</string>
 	<string name="screen_settings_error_report_label">Send log file</string>
 	<string name="screen_settings_error_report_failed">Sending failed</string>
@@ -396,6 +432,8 @@
 	<string name="screen_settings_section_version">Version</string>
 
 	<string name="screen_settings_advanced_settings">Advanced Settings</string>
+	<string name="screen_settings_microsoft_apps_workaround_label">Workaround opening Microsoft files</string>
+	<string name="screen_settings_microsoft_apps_workaround_summary">Open files in Microsoft apps with write permission</string>
 	<string name="screen_settings_background_unlock_preparation_label">Accelerate unlock</string>
 	<string name="screen_settings_background_unlock_preparation_label_summary">Download vault config in the background while prompted to enter the password or biometric auth</string>
 	<string name="screen_settings_keep_unlocked_while_editing_files">Keep unlocked</string>
@@ -409,7 +447,7 @@
 	<string name="screen_cloud_settings_onedrive_connections">OneDrive connections</string>
 	<string name="screen_cloud_settings_sharepoint_connections">SharePoint connections</string>
 	<string name="screen_cloud_settings_webdav_connections">WebDAV connections</string>
-	<string name="screen_cloud_settings_webdav_provider_connections">%1$s connections</string>
+	<string name="screen_cloud_settings_provider_connections">%1$s connections</string>
 	<string name="screen_cloud_settings_pcloud_connections">pCloud connections</string>
 	<string name="screen_cloud_settings_box_connections">Box connections</string>
 	<string name="screen_cloud_settings_s3_connections">S3 connections</string>
@@ -570,6 +608,11 @@
 	<string name="dialog_debug_mode_disclaimer_title">Attention</string>
 	<string name="dialog_debug_mode_positive_button">Enable</string>
 	<string name="dialog_debug_mode_negative_button" translatable="false">@string/dialog_button_cancel</string>
+
+	<string name="dialog_microsoft_workaround_disclaimer_hint">Due to a bug in Microsoft apps, the file to be edited must be shared with these apps in a public media folder on your device. After Cryptomator is resumed, the publicly accessible file is deleted again, but Cryptomator cannot influence what has happened to this file in the meantime. If its changes can\'t be saved to the vault, the file stays there until Cryptomator is started again a few hours later. Make sure that you are aware of this behavior when activating this option. This will only apply to Microsoft file types.</string>
+	<string name="dialog_microsoft_workaround_disclaimer_title" translatable="false">@string/dialog_debug_mode_disclaimer_title</string>
+	<string name="dialog_microsoft_workaround_positive_button" translatable="false">@string/screen_settings_section_auto_photo_upload_toggle</string>
+	<string name="dialog_microsoft_workaround_negative_button" translatable="false">@string/dialog_button_cancel</string>
 
 
 	<string name="dialog_disable_app_obscured_disclaimer_hint">This setting is a security feature and prevents other apps from tricking users into doing things they do not wan\'t to do.\n\nBy disabling, you confirm that you are <a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">aware of the risks</a>.</string>
